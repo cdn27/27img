@@ -240,7 +240,7 @@ hero:nth-child(10){ transform:translateZ(45px); }
 }
 .username {
   color: black;  /* Fallback: assume this color ON TOP of image */
-  background: url(https://fastly.jsdelivr.net/gh/cdn27/new/sname1.gif);
+  background: url(https://fastly.jsdelivr.net/gh/cdn27/27img/new/sname1.gif);
   font-family:SF Espresso Shack;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -252,7 +252,7 @@ hero:nth-child(10){ transform:translateZ(45px); }
 }
 .username1 {
   color: black;  /* Fallback: assume this color ON TOP of image */
-  background: url(https://fastly.jsdelivr.net/gh/cdn27/new/sname.gif);
+  background: url(https://fastly.jsdelivr.net/gh/cdn27/27img/new/sname.gif);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   animation: swing 4s infinite;
